@@ -14,3 +14,37 @@ body {
     line-height: 1.6;
 
 }
+header {
+    background:color(srgb red green blue);
+    color: rgb(21, 20, 20);
+    text-align: center;
+    padding: 25px 20px;
+}
+
+nav {
+    background-color: #565758;
+    padding: 18px;
+    text-align: center;
+}
+
+nav a {
+    color: rgb(13, 13, 13);
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: bold;
+    margin: 0 25px;
+    padding: 10px 15px;
+    transition: 0.3s ease;
+}
+
+nav a:hover {
+    background-color: #080323;
+    color: #709de5;
+    border-radius: 5px;
+}
+
+
+
+
+
+

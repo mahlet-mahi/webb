@@ -1,5 +1,10 @@
 
-
+:root{
+    --primary-color: #382a5e;
+    --secondary-color: #a0aaf2;
+    --text-color: #0a0a0a;
+    --background-color: #f0f2f5;
+}
 
 * {
     margin: 0;
@@ -9,42 +14,179 @@
 
 body {
     font-family: Arial, Helvetica, sans-serif;
-    background-color: #f4f6f9;
-    color: #333;
+    background-color: var(--background-color);
+    color: var(--text-color);
     line-height: 1.6;
 
 }
 header {
-    background:color(srgb red green blue);
-    color: rgb(21, 20, 20);
+    background:color var(--primary-color);
+    color: var(--text-color);
     text-align: center;
-    padding: 25px 20px;
-}
+    padding: 25px;}
 
 nav {
-    background-color: #565758;
+    background-color: var(--secondary-color);
     padding: 18px;
     text-align: center;
 }
 
 nav a {
-    color: rgb(13, 13, 13);
+    color: var(--text-color);
     text-decoration: none;
     font-size: 18px;
     font-weight: bold;
     margin: 0 25px;
     padding: 10px 15px;
-    transition: 0.3s ease;
+
 }
 
 nav a:hover {
-    background-color: #080323;
-    color: #709de5;
+    background-color: var(--primary-color);
+    color: var(--text-color);
     border-radius: 5px;
 }
+ h1{
+    color: var(--text-color);
+    font-size: 36px;
+    font-weight: bold;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif ;
+    letter-spacing: 4px;
+ }
+ h1::before {
+  content: "★ ";
+  color: gold;
+}
+ header p{
+    color: var(--text-color);
+    font-size: 18px;
+    margin-top: 10px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif ;
+ }
+  header table{
+    margin: 20px 20px;
+    border-collapse: separate;
+    width: 80%;
+
+    background-color: var(--background-color);
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    border-radius: 5px;
+ 
+  }
+ header td {
+    padding: 12px 15px;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+ }
 
 
+ table img {
+    width: 250px;
+    height: 100px;
+    border-collapse: collapse;    
+  border-radius: 5px;
 
+}
+  
+  figcaption {
+    font-size: 14px;
+    font-style: italic;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif ;
+    border: 1px solid #8b5353;
+    text-align: center;
+    padding: 5px 10px;
+  }
+  figcaption:hover {
+    color: #1c4da0;
+    text-transform: uppercase;
+    background-color:  var(--background-color);
+  }
+    
+  section {
+    border: 1px solid #ccc;
+margin: 20px 20px 20px 20px;
+    padding: 20px 20px 20px 20px ;
+    text-align: center;
+    line-height: 2;
+    background-color: var(--background-color);
+}
+ section h2{
+    text-align: center;
+    color: rgb(14, 23, 14);
+    font-size: 28px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif ;
+    font-weight:light;
 
+}
+h3{
+    text-align: center;
+    color: rgb(56, 77, 56);
+    font-size: 24px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif ;
+    font-weight:light;
+}
+ul{
+    text-align: left;
+}
+ul li::first-letter{
 
+    color:  #50507e;
+    font-size: 24px;
+    font-weight: bold;
+}
+h2{
+    text-align: center;
+    color: rgb(12, 21, 12);
+    font-size: 28px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif ;
+    font-weight:light;
+}   
+ section table {
+    border-collapse: collapse;
+    background-color: var(--background-color);
+border: 1px solid #6b3535;
+    border-radius: 5px;
+    width: 100%;
+     tr:nth-child(even) { background: var(--secondary-color);
+    color: white;}
+    tr:nth-child(odd) { background: #8f8fba; }
+ } 
+ head {
+font-weight: bold;
+font-size: 18px;
+}
 
+section a{
+    text-decoration: none;
+    border: 1px solid #8e66d3;
+    padding: 5px 20px 5px 20px;
+     border-radius: 20px;
+     width: 100px;
+     color:black;
+     font-weight: bold;
+background-color:rgb(177, 145, 226);
+}
+section a:hover{
+    background-color: var(--primary-color);
+    color: var(--text-color);
+    border-radius: 5px;
+}
+#copyright{
+     background-color: rgb(163, 145, 230);
+    color: white;
+    text-align: center;
+    padding: 15px;
+    font-size: 14px;
+    font-weight:light;
+}
+    
+
+footer {
+       border: 1px solid #ccc;
+       border-radius: 5px;
+     margin: 20px ;
+    padding: 20px;
+    text-align: center;
+    line-height: 2;
+    background-color: var(--background-color);
+}
